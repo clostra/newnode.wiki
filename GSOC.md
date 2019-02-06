@@ -10,9 +10,9 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **Skills:** C, hashing, knowledge of tokens and t[wo-factor](https://searchsecurity.techtarget.com/definition/two-factor-authentication) authentication, [principles of least privilege](https://searchsecurity.techtarget.com/definition/principle-of-least-privilege-POLP), etc.
 
-**Difficulty:  **Medium
+**Difficulty:** Medium
 
-**Mento**r: Greg Hazel,Stanislav Shalunov
+**Mentor:** Greg Hazel,Stanislav Shalunov
 
 **Peer selection**
 
