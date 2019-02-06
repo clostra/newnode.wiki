@@ -6,9 +6,9 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **DHT attack filtering**
 
-**Description: **Distributed Hash Tables face threats from various attack types, such as Sybil, Eclipse, Routing and Storage, and more. Ways to combat these attacks is an area of active research and development in the field. We will investigate and implement some methods for detecting these attacks and shutting them down.
+**Description:** Distributed Hash Tables face threats from various attack types, such as Sybil, Eclipse, Routing and Storage, and more. Ways to combat these attacks is an area of active research and development in the field. We will investigate and implement some methods for detecting these attacks and shutting them down.
 
-**Skills: **C, hashing, knowledge of tokens and t[wo-factor](https://searchsecurity.techtarget.com/definition/two-factor-authentication) authentication, [principles of least privilege](https://searchsecurity.techtarget.com/definition/principle-of-least-privilege-POLP), etc.
+**Skills:** C, hashing, knowledge of tokens and t[wo-factor](https://searchsecurity.techtarget.com/definition/two-factor-authentication) authentication, [principles of least privilege](https://searchsecurity.techtarget.com/definition/principle-of-least-privilege-POLP), etc.
 
 **Difficulty:  **Medium
 
@@ -16,50 +16,50 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **Peer selection**
 
-**Description: **Given a vast network of nodes, there are a variety of ways to select peers to keep in the routing table, as well as a large number of routes to evaluate and update. Methods employed must optimize proximity of neighbor nodes, and resilience to network failure.
+**Description:** Given a vast network of nodes, there are a variety of ways to select peers to keep in the routing table, as well as a large number of routes to evaluate and update. Methods employed must optimize proximity of neighbor nodes, and resilience to network failure.
 
-**Skills: **C, P2P networking, proximity optimization, network resilience
+**Skills:** C, P2P networking, proximity optimization, network resilience
 
-**Difficulty: **Medium
+**Difficulty:** Medium
 
-**Mentor:**: Greg Hazel,Stanislav Shalunov
+**Mentor:** Greg Hazel,Stanislav Shalunov
 
 **Simultaneous request creation**
 
-**Description: **Nodes receive requests for large files, and can request parts of those files from multiple peers. Deciding when to split up the request, the number of parts, and number of redundant requests will help optimize delivery.
+**Description:** Nodes receive requests for large files, and can request parts of those files from multiple peers. Deciding when to split up the request, the number of parts, and number of redundant requests will help optimize delivery.
 
-**Skills: **C, P2P/D2D networking, mesh networking, CDNs, caching Web proxies, request redirectors
+**Skills:** C, P2P/D2D networking, mesh networking, CDNs, caching Web proxies, request redirectors
 
-**Difficulty: **Medium to hard
+**Difficulty:** Medium to hard
 
-**Mentor:**: Greg Hazel,Stanislav Shalunov
+**Mentor:** Greg Hazel,Stanislav Shalunov
 
 **Predictive caching**
 
-**Description: **Prefetching routes and node neighbors are a powerful tool for increasing performance. Various techniques will be explored and implemented to warm up caches in advance of user need.
+**Description:** Prefetching routes and node neighbors are a powerful tool for increasing performance. Various techniques will be explored and implemented to warm up caches in advance of user need.
 
-**Skills: **C, prefetching in a mesh network, far- and near-side throttling, stream prefetchers, global history buffers, indirect prefetching 
+**Skills:** C, prefetching in a mesh network, far- and near-side throttling, stream prefetchers, global history buffers, indirect prefetching 
 
-**Difficulty: **Medium to hard
+**Difficulty:** Medium to hard
 
-**Mentor:**: Greg Hazel,Stanislav Shalunov
+**Mentor:** Greg Hazel,Stanislav Shalunov
 
 **WebRTC for transports.**
 
-**Description: **Using transport protocol encryption identical to BitTorrent is one way to appear as a needle in a haystack. Another way is to use WebRTC as a transport, to fit into a different haystack.
+**Description:** Using transport protocol encryption identical to BitTorrent is one way to appear as a needle in a haystack. Another way is to use WebRTC as a transport, to fit into a different haystack.
 
-**Skills: **C, JavaScript, TP encryption, WebRTC
+**Skills:** C, JavaScript, TP encryption, WebRTC
 
-**Difficulty: **Medium
+**Difficulty:** Medium
 
-**Mentor:**: Greg Hazel,Stanislav Shalunov
+**Mentor:** Greg Hazel,Stanislav Shalunov
 
 **Making NewNode able to use any pluggable transport**
 
 **Description:** Pluggable transports are a generic mechanism that transform network traffic using sub-processes. Here we will develop the API to support various open source PTs. 
 
-**Skills: **C, Pluggable Transports, PT APIs
+**Skills:** C, Pluggable Transports, PT APIs
 
-**Difficulty: **Medium
+**Difficulty:** Medium
 
 **Mentor:** Greg Hazel,Stanislav Shalunov
