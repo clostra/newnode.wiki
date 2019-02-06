@@ -4,7 +4,7 @@ You’ll prove your ability by doing the work.  The more work you put into an ap
 
 Having performed similar work in the past is a good predictor of your ability to perform such work in the future. Even better is work on the suggested project: if you can show that you're already doing the work that needs to be done, and you have done it successfully, you may already have convinced us you can do it. 
 
-### DHT attack filtering
+## DHT attack filtering
 
 **Description:** Distributed Hash Tables face threats from various attack types, such as Sybil, Eclipse, Routing and Storage, and more. Ways to combat these attacks is an area of active research and development in the field. We will investigate and implement some methods for detecting these attacks and shutting them down.
 
@@ -14,7 +14,7 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **Mentor:** Greg Hazel,Stanislav Shalunov
 
-**Peer selection**
+## Peer selection
 
 **Description:** Given a vast network of nodes, there are a variety of ways to select peers to keep in the routing table, as well as a large number of routes to evaluate and update. Methods employed must optimize proximity of neighbor nodes, and resilience to network failure.
 
@@ -24,7 +24,7 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **Mentor:** Greg Hazel,Stanislav Shalunov
 
-**Simultaneous request creation**
+## Simultaneous request creation
 
 **Description:** Nodes receive requests for large files, and can request parts of those files from multiple peers. Deciding when to split up the request, the number of parts, and number of redundant requests will help optimize delivery.
 
@@ -34,7 +34,7 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **Mentor:** Greg Hazel,Stanislav Shalunov
 
-**Predictive caching**
+## Predictive Caching
 
 **Description:** Prefetching routes and node neighbors are a powerful tool for increasing performance. Various techniques will be explored and implemented to warm up caches in advance of user need.
 
@@ -44,7 +44,7 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **Mentor:** Greg Hazel,Stanislav Shalunov
 
-**WebRTC for transports.**
+## WebRTC for transports
 
 **Description:** Using transport protocol encryption identical to BitTorrent is one way to appear as a needle in a haystack. Another way is to use WebRTC as a transport, to fit into a different haystack.
 
@@ -54,7 +54,7 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **Mentor:** Greg Hazel,Stanislav Shalunov
 
-**Making NewNode able to use any pluggable transport**
+## Making NewNode able to use any pluggable transport
 
 **Description:** Pluggable transports are a generic mechanism that transform network traffic using sub-processes. Here we will develop the API to support various open source PTs. 
 
