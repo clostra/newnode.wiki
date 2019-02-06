@@ -4,7 +4,7 @@ You’ll prove your ability by doing the work.  The more work you put into an ap
 
 Having performed similar work in the past is a good predictor of your ability to perform such work in the future. Even better is work on the suggested project: if you can show that you're already doing the work that needs to be done, and you have done it successfully, you may already have convinced us you can do it. 
 
-**DHT attack filtering**
+### DHT attack filtering
 
 **Description:** Distributed Hash Tables face threats from various attack types, such as Sybil, Eclipse, Routing and Storage, and more. Ways to combat these attacks is an area of active research and development in the field. We will investigate and implement some methods for detecting these attacks and shutting them down.
 
