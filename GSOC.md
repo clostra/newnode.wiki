@@ -34,7 +34,7 @@ Having performed similar work in the past is a good predictor of your ability to
 
 **Mentor:** Greg Hazel,Stanislav Shalunov
 
-## Predictive Caching
+## Predictive caching
 
 **Description:** Prefetching routes and node neighbors are a powerful tool for increasing performance. Various techniques will be explored and implemented to warm up caches in advance of user need.
 
